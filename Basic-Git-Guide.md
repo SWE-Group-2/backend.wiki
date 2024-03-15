@@ -15,11 +15,24 @@ Good practice to keep commits (reasonably) small. For example, suppose you have 
 Ideally these would be three different commits. 
 ```bash
 git add config.py
-git commit -m "fix: typo"
+git commit -m "fix: typo that broke code"
 git add user_api.py
 git commit -m "feat: added login method"
 git add README.md
 git commit -m "chore: updated readme"
 git push
 ```
-As for commit naming conventions, I use Conventional Commits.
+As for commit name / description conventions, I use [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/#summary) but that's just a preference, no need to unless you want to. Again short and descriptive within reason.
+## Pull Requests (PR)
+When you are done implementing the feature you would like, it's time to get ready to merge into main.
+* Before opening the pull request, you should merge the main branch into your branch first and fix any merge conflicts (got scolded by Ajarn Piti for not doing this myself lmao). 
+```
+git checkout main
+git pull
+git checkout your-branch
+git merge main
+```
+* Following the PR etiquette that Ajarn Piti went over in class, if required, provide an overview of what changes you made and why + any other important information or things you're worried about in the description of the PR.
+* Request someone to review the PR. They will (hopefully) give constructive feedback or a LGTM.
+
+If you want the team to see your progress, you can also open a *draft PR* -- a PR that cannot yet be merged but can be seen.
